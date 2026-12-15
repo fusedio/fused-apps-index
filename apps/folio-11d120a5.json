@@ -2,7 +2,7 @@
   "slug": "folio-11d120a5",
   "repo": "amanbagrecha/folio",
   "branch": "main",
-  "commit": "ef1ed9ad57a03a862682540a58d7c7d5d8ce75dc",
+  "commit": "094458b44438676d891ab9d6b672f4d87420e603",
   "name": "Folio",
   "description": "Search, sort and clean up the files in any folder by meaning with a local embedding model. Text, images, video and audio. Nothing is uploaded.",
   "category": "local-ai",
